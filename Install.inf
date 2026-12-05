@@ -1,0 +1,57 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur, Scheme.Txt
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+Scheme.Txt = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%Cross%,%10%\%CUR_DIR%\%Text%,%10%\%CUR_DIR%\%Hand%,%10%\%CUR_DIR%\%Unavailiable%,%10%\%CUR_DIR%\%Vert%,%10%\%CUR_DIR%\%Horz%,%10%\%CUR_DIR%\%Dgn1%,%10%\%CUR_DIR%\%Dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,%10%\%CUR_DIR%\%pin%,%10%\%CUR_DIR%\%person%"
+
+[Scheme.Cur]
+"normal select.ani"
+"help.ani"
+"wib (work in background).ani"
+"busy.ani"
+"precision.cur"
+"text.ani"
+"handwrite.ani"
+"unavailable.ani"
+"vertical.ani"
+"horizontal.ani"
+"diagonal1.ani"
+"diagonal2.ani"
+"move.ani"
+"alt.ani"
+"link.ani"
+"location.cur"
+"person.cur"
+
+[Scheme.Txt]
+readme.txt
+nahida.crs
+
+[Strings]
+CUR_DIR         = "Cursors\Nahida HD"
+SCHEME_NAME     = "Nahida HD (96x96)"
+pointer         = "normal select.ani"
+help            = "help.ani"
+work            = "wib (work in background).ani"
+busy            = "busy.ani"
+text            = "text.ani"
+Hand            = "handwrite.ani"
+Unavailiable    = "unavailable.ani"
+Vert            = "vertical.ani"
+Horz            = "horizontal.ani"
+Dgn1            = "diagonal1.ani"
+Dgn2            = "diagonal2.ani"
+move            = "move.ani"
+alternate       = "alt.ani"
+Cross           = "precision.cur"
+link            = "link.ani"
+pin             = "location.cur"
+person          = "person.cur"
